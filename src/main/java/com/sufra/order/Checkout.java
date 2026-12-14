@@ -23,3 +23,5 @@ public class Checkout {
         return new Receipt(subtotal, discount, fee);
     }
 }
+// Possible logic/design issue:
+// distanceKm uses int, so fractional distances such as 1.5 km cannot be represented.
